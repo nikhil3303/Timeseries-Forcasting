@@ -1,4 +1,6 @@
-FROM tiangolo/uvicorn-gunicorn:python3.10.13
+FROM tiangolo/uvicorn-gunicorn:python3.10
+
+LABEL maintainer="Sebastian Ramirez <tiangolo@gmail.com>"
 
 WORKDIR /code
 

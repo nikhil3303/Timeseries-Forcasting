@@ -1,5 +1,5 @@
 import os
-import model.model as script
+import app.model.model as script
 from fastapi import FastAPI, File, UploadFile, HTTPException, logger
 import shutil
 import pandas as pd
